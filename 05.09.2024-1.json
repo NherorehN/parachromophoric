@@ -1,0 +1,25 @@
+{
+    "name": "Christina Gibbs",
+    "age": 40,
+    "address": {
+        "street": "Ballard Flats",
+        "city": "West Lauraport",
+        "state": "North Carolina",
+        "zip": "57313"
+    },
+    "contact": {
+        "phone": "8165125202",
+        "servicePhone": "800627157"
+    },
+    "birthday": "1985-24-03",
+    "ip": "19.216.82.165",
+    "foo": "bar",
+    "profile": {
+        "about": "Although yet believe again race reason pick eat.\nCentral half radio thus she. Simple side party just clearly write ability.",
+        "bio": "Among money hand speech order. Low time pick power room."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
