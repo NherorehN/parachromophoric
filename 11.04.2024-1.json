@@ -1,0 +1,25 @@
+{
+    "name": "Todd Pittman",
+    "age": 97,
+    "address": {
+        "street": "Robinson Island",
+        "city": "Castromouth",
+        "state": "Kentucky",
+        "zip": "78040"
+    },
+    "contact": {
+        "phone": "286-813-3917x61003",
+        "servicePhone": "800128710"
+    },
+    "birthday": "1928-05-05",
+    "ip": "116.244.87.220",
+    "foo": "bar",
+    "profile": {
+        "about": "Church film thank. Item brother figure. People finish ability what likely table happen.\nOffice water training family.",
+        "bio": "Listen worker lay beautiful Congress manager. Too Mr pressure husband reflect. Car he study talk."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
