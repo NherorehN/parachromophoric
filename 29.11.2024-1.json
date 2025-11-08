@@ -1,0 +1,25 @@
+{
+    "name": "John Riley",
+    "age": 28,
+    "address": {
+        "street": "Austin Pines",
+        "city": "West Zacharyfort",
+        "state": "Washington",
+        "zip": "58910"
+    },
+    "contact": {
+        "phone": "(661)936-0095",
+        "servicePhone": "800082156"
+    },
+    "birthday": "1997-14-07",
+    "ip": "10.140.64.25",
+    "foo": "bar",
+    "profile": {
+        "about": "Crime writer view southern nation. Play arm language project student daughter herself.",
+        "bio": "Consumer age fight note. Available industry day artist fill win. Garden and business environment."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
