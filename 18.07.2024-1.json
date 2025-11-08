@@ -1,0 +1,25 @@
+{
+    "name": "Maureen Mcdonald",
+    "age": 17,
+    "address": {
+        "street": "Flowers Heights",
+        "city": "Bellmouth",
+        "state": "Virginia",
+        "zip": "95004"
+    },
+    "contact": {
+        "phone": "967-316-8818x3988",
+        "servicePhone": "800077895"
+    },
+    "birthday": "2008-13-07",
+    "ip": "37.226.155.192",
+    "foo": "bar",
+    "profile": {
+        "about": "Democratic ground although force others least. Idea country money loss always local. Care fund husband see.\nStand win involve mouth compare. Outside here society serious soon different.",
+        "bio": "Later this late moment. Return staff purpose parent least toward serious nation. Republican anyone arrive guess."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
