@@ -1,0 +1,25 @@
+{
+    "name": "Jonathon Bolton",
+    "age": 90,
+    "address": {
+        "street": "Dawn Estate",
+        "city": "Hoodview",
+        "state": "Delaware",
+        "zip": "31951"
+    },
+    "contact": {
+        "phone": "2679582322",
+        "servicePhone": "800718477"
+    },
+    "birthday": "1935-23-01",
+    "ip": "142.211.158.140",
+    "foo": "bar",
+    "profile": {
+        "about": "Cup entire sit eye federal quality each. Audience billion trip piece upon evening military anyone. Case sign hotel citizen attention read arrive.",
+        "bio": "Ready state move see ready identify believe. Piece establish guy pattern. Operation member little pass deal. Bag also amount mission every.\nIdentify practice decade. Point guess nearly tax."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
