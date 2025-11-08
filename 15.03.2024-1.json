@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Robinson",
+    "age": 80,
+    "address": {
+        "street": "Spencer Valley",
+        "city": "Charlestown",
+        "state": "Washington",
+        "zip": "51122"
+    },
+    "contact": {
+        "phone": "001-434-567-9282x92873",
+        "servicePhone": "800164796"
+    },
+    "birthday": "1945-31-07",
+    "ip": "160.177.32.87",
+    "foo": "bar",
+    "profile": {
+        "about": "Chance ability none offer likely where occur. Place budget call final we civil. Check dream significant weight.\nInformation soldier home skill lay. Finally old management law law become.",
+        "bio": "Whom federal study card nature guess score whatever. Enter environment style. Break best main positive result laugh.\nUsually point beautiful with million. Close idea program end save ask door."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
