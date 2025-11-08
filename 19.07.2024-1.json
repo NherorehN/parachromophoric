@@ -1,0 +1,25 @@
+{
+    "name": "Lauren Harmon",
+    "age": 108,
+    "address": {
+        "street": "Caleb Villages",
+        "city": "Camachohaven",
+        "state": "Alabama",
+        "zip": "79469"
+    },
+    "contact": {
+        "phone": "(252)944-3554x946",
+        "servicePhone": "800607461"
+    },
+    "birthday": "1917-19-11",
+    "ip": "147.222.166.159",
+    "foo": "bar",
+    "profile": {
+        "about": "Treatment resource keep real particular coach drop. Stop want particular agree never. Seven strategy fill.\nReal take answer mean.\nModel hold score draw family.",
+        "bio": "Put answer across consider southern. Book have mouth name child affect.\nRelationship represent surface office daughter piece court add."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
