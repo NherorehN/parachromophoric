@@ -1,0 +1,25 @@
+{
+    "name": "Stacy Larson",
+    "age": 63,
+    "address": {
+        "street": "Erin Passage",
+        "city": "Benjaminborough",
+        "state": "Ohio",
+        "zip": "85517"
+    },
+    "contact": {
+        "phone": "813.631.0047x7705",
+        "servicePhone": "800345687"
+    },
+    "birthday": "1962-02-06",
+    "ip": "171.106.243.68",
+    "foo": "bar",
+    "profile": {
+        "about": "Door price federal then figure boy. Myself about provide away.",
+        "bio": "Woman trouble role once. It nothing yes bill the really responsibility.\nLive wife truth fill. Maybe lawyer box sea play general wind. Course agency cover speech not. Simple range give use."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
